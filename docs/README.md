@@ -1,6 +1,6 @@
 # Documentation Set
 
-This folder contains the product and implementation brief for the proposed Zetilace Sieve documentation website. It is a planning set; it does not imply that the website features described here have already been implemented.
+This folder preserves the product and implementation brief for the Zetilace Sieve documentation website. The website implementation now exists in source, but this planning set remains the reference for scope and acceptance criteria; it does not imply that the site is deployed or approved for production.
 
 ## Reading order
 

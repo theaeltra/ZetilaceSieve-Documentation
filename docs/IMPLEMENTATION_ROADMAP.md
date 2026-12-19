@@ -1,6 +1,6 @@
 # Implementation Roadmap — Sieve Documentation Website
 
-This roadmap sequences the future website implementation. It does not claim that any site phase is complete.
+This roadmap records the planned implementation sequence and acceptance criteria. The website implementation now exists in source; the phase checklist remains a validation guide and does not claim deployment, owner approval, or production readiness.
 
 ## Phase A — Foundation and decisions
 
