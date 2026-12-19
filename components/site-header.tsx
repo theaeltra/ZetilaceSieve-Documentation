@@ -17,6 +17,7 @@ export function SiteHeader() {
     <header className="site-header">
       <div className="header-inner">
         <Link className="wordmark" href="/" aria-label="Zetilace Sieve documentation home">
+          <span className="brand-mark brand-mark-light" aria-hidden="true" /><span className="brand-mark brand-mark-dark" aria-hidden="true" />
           <span className="wordmark-primary">zetilace</span><span className="wordmark-divider">/</span><span className="wordmark-product">sieve</span>
         </Link>
         <nav className="header-nav" aria-label="Main navigation">
